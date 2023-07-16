@@ -1,0 +1,114 @@
+﻿@model IEnumerable<YallaBaity.Models.Driver1>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Areas/DashBoard/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.DriverName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Phone)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Password)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NationalIdcardFace)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NationalIdcardBack)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.HealthCertificateFace)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.HealthCertificateBack)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DrivingLicenseFace)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DrivingLicenseBack)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PersonalLicenseFace)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PersonalLicenseBack)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IsDelete)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IsApproved)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IsActive)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.DriverName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Phone)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Password)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NationalIdcardFace)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NationalIdcardBack)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.HealthCertificateFace)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.HealthCertificateBack)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DrivingLicenseFace)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DrivingLicenseBack)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PersonalLicenseFace)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PersonalLicenseBack)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsDelete)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsApproved)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsActive)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.DriverId">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.DriverId">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.DriverId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAIwnCNjYO1kGixzIPSDOJhwAAAAACAAAAAAADZgAAwAAAABAAAABcYhSz+7SHoxB1+Kio+NRiAAAAAASAAACgAAAAEAAAAJeBf2hu6yV7AiAlM1usl+0gAAAAMM4o6+KZCop9iQ0eRh8P/xWOz17NCPeszCGjuleKSQoUAAAASHIoalQVEnFeRO6yqvfT3Pqkr/w=</EncryptedPassword>
+    <_PublishTargetUrl>ftp://YallaBaity.somee.com/www.YallaBaity.somee.com</_PublishTargetUrl>
+    <History>False|2023-03-06T19:04:12.7577523Z;False|2023-03-06T20:56:09.5183874+02:00;False|2023-03-06T20:48:05.5760653+02:00;False|2023-03-06T20:35:06.1191753+02:00;False|2023-03-06T20:23:42.8815371+02:00;False|2023-03-06T20:12:55.8100941+02:00;False|2023-03-06T20:07:41.3892125+02:00;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="Microsoft.CodeAnalysis.Workspaces.dll">
+      <publishTime>12/11/2020 02:16:26</publishTime>
+    </File>
+    <File Include="System.Composition.Convention.dll">
+      <publishTime>05/11/2016 06:55:42</publishTime>
+    </File>
+    <File Include="tr/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/11/2020 02:15:14</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
